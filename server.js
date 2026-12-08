@@ -1,5 +1,5 @@
 /* ============================================================================
-   MADRÉ — Calendrier des cuissons & réservations de pains
+   MADRE — Calendrier des cuissons & réservations de pains
    Serveur complet en un seul fichier (Node.js pur, aucune dépendance).
    Stockage : fichier JSON (data.json), créé automatiquement.
    Mot de passe boulanger : variable d'environnement ADMIN_PASSWORD
